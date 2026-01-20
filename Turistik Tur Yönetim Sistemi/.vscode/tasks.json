@@ -1,0 +1,36 @@
+{
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: TÜM PROJEYİ DERLE",
+            "command": "/usr/bin/g++",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "main.cpp",
+                "mekan.cpp",
+                "tur.cpp",
+                "kayit.cpp",
+                "rehber.cpp",
+                "tarihiTur.cpp",
+                "dogaTuru.cpp",
+                "utility.cpp",
+                "pathfinder.cpp",
+                "-o",
+                "${fileDirname}/programalama_atolyesi"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Tüm proje dosyalarını derler"
+        }
+    ],
+    "version": "2.0.0"
+}
